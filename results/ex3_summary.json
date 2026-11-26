@@ -1,0 +1,151 @@
+{
+  "settings": {
+    "learning_rate": 0.005,
+    "momentum": 0.9,
+    "batch_size": 64,
+    "epochs": 30,
+    "dropout_probability": 0.5,
+    "rotation_degrees": 10,
+    "max_translation": [
+      0.1,
+      0.1
+    ]
+  },
+  "seed_42": {
+    "Baseline": {
+      "selected_epoch": 6,
+      "train_acc": 0.7825333333333333,
+      "val_acc": 0.711,
+      "test_acc": 0.7061,
+      "gap_pt": 7.643333333333335,
+      "test_recall": {
+        "airplane": 0.736,
+        "automobile": 0.843,
+        "bird": 0.489,
+        "cat": 0.413,
+        "deer": 0.616,
+        "dog": 0.666,
+        "frog": 0.885,
+        "horse": 0.814,
+        "ship": 0.845,
+        "truck": 0.754
+      }
+    },
+    "Dropout": {
+      "selected_epoch": 28,
+      "train_acc": 0.8631111111111112,
+      "val_acc": 0.7676,
+      "test_acc": 0.7587,
+      "gap_pt": 10.441111111111113,
+      "test_recall": {
+        "airplane": 0.774,
+        "automobile": 0.872,
+        "bird": 0.634,
+        "cat": 0.591,
+        "deer": 0.725,
+        "dog": 0.662,
+        "frog": 0.836,
+        "horse": 0.818,
+        "ship": 0.822,
+        "truck": 0.853
+      }
+    },
+    "Augmentation": {
+      "selected_epoch": 29,
+      "train_acc": 0.8085555555555556,
+      "val_acc": 0.7766,
+      "test_acc": 0.7646,
+      "gap_pt": 4.395555555555564,
+      "test_recall": {
+        "airplane": 0.836,
+        "automobile": 0.822,
+        "bird": 0.663,
+        "cat": 0.595,
+        "deer": 0.764,
+        "dog": 0.628,
+        "frog": 0.82,
+        "horse": 0.811,
+        "ship": 0.869,
+        "truck": 0.838
+      }
+    },
+    "Dropout + augmentation": {
+      "selected_epoch": 30,
+      "train_acc": 0.7798,
+      "val_acc": 0.7558,
+      "test_acc": 0.7499,
+      "gap_pt": 2.9900000000000038,
+      "test_recall": {
+        "airplane": 0.745,
+        "automobile": 0.856,
+        "bird": 0.605,
+        "cat": 0.5,
+        "deer": 0.712,
+        "dog": 0.783,
+        "frog": 0.774,
+        "horse": 0.783,
+        "ship": 0.876,
+        "truck": 0.865
+      }
+    }
+  },
+  "seeds": {
+    "Baseline": {
+      "epoch": {
+        "mean": 6.8,
+        "sd": 1.0954451150103321
+      },
+      "train": {
+        "mean": 79.85777777777778,
+        "sd": 1.6691292917544138
+      },
+      "test": {
+        "mean": 71.178,
+        "sd": 0.4779853554241979
+      },
+      "gap": {
+        "mean": 8.679777777777778,
+        "sd": 1.2730001018300319
+      },
+      "n": 5
+    },
+    "Dropout": {
+      "epoch": {
+        "mean": 26.8,
+        "sd": 1.9235384061671346
+      },
+      "train": {
+        "mean": 85.50311111111111,
+        "sd": 0.6104088894713776
+      },
+      "test": {
+        "mean": 75.376,
+        "sd": 0.43397004504919184
+      },
+      "gap": {
+        "mean": 10.12711111111111,
+        "sd": 0.513774822175271
+      },
+      "n": 5
+    },
+    "Augmentation": {
+      "epoch": {
+        "mean": 28.6,
+        "sd": 1.140175425099138
+      },
+      "train": {
+        "mean": 80.80088888888889,
+        "sd": 0.35533187408497596
+      },
+      "test": {
+        "mean": 75.97999999999999,
+        "sd": 0.6533375850201796
+      },
+      "gap": {
+        "mean": 4.8208888888888906,
+        "sd": 0.7970777646898521
+      },
+      "n": 5
+    }
+  }
+}
