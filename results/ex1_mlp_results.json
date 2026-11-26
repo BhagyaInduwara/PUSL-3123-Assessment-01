@@ -1,0 +1,17 @@
+{
+  "model": "MLP 3072-512-256-10",
+  "parameters": 1707274,
+  "learning_rate": 0.001,
+  "momentum": 0.9,
+  "batch_size": 64,
+  "epochs_trained": 30,
+  "selected_epoch": 12,
+  "train_loss": 0.9655861045307583,
+  "train_acc": 0.674,
+  "val_loss": 1.318918518447876,
+  "val_acc": 0.5428,
+  "test_loss": 1.323377495574951,
+  "test_acc": 0.5329,
+  "avg_epoch_time_s": 22.186146434148153,
+  "device": "cpu"
+}
