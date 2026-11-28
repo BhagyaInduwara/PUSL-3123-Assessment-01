@@ -1,0 +1,38 @@
+[
+    {
+        "Model": "Small Width",
+        "Test Accuracy (%)": 68.44,
+        "Test Loss": 0.9335,
+        "Train-Test Gap (pp)": 7.58
+    },
+    {
+        "Model": "Medium Width",
+        "Test Accuracy (%)": 70.92,
+        "Test Loss": 0.8731,
+        "Train-Test Gap (pp)": 8.95
+    },
+    {
+        "Model": "Large Width",
+        "Test Accuracy (%)": 73.02,
+        "Test Loss": 0.8246,
+        "Train-Test Gap (pp)": 11.0
+    },
+    {
+        "Model": "Shallow Depth",
+        "Test Accuracy (%)": 70.51,
+        "Test Loss": 0.8798,
+        "Train-Test Gap (pp)": 8.95
+    },
+    {
+        "Model": "Medium Depth",
+        "Test Accuracy (%)": 74.33,
+        "Test Loss": 0.7756,
+        "Train-Test Gap (pp)": 9.85
+    },
+    {
+        "Model": "Deep Depth",
+        "Test Accuracy (%)": 73.81,
+        "Test Loss": 0.7745,
+        "Train-Test Gap (pp)": 9.98
+    }
+]
