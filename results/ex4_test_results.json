@@ -7,9 +7,9 @@
     },
     {
         "Model": "Medium Width",
-        "Test Accuracy (%)": 70.92,
+        "Test Accuracy (%)": 70.93,
         "Test Loss": 0.8731,
-        "Train-Test Gap (pp)": 8.95
+        "Train-Test Gap (pp)": 8.94
     },
     {
         "Model": "Large Width",
@@ -19,9 +19,9 @@
     },
     {
         "Model": "Shallow Depth",
-        "Test Accuracy (%)": 70.51,
-        "Test Loss": 0.8798,
-        "Train-Test Gap (pp)": 8.95
+        "Test Accuracy (%)": 70.93,
+        "Test Loss": 0.8731,
+        "Train-Test Gap (pp)": 8.94
     },
     {
         "Model": "Medium Depth",
