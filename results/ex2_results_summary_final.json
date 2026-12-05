@@ -4,13 +4,13 @@
       "parameters": 1707274,
       "selected_epoch": 12,
       "learning_rate": 0.001,
-      "train_acc": 0.6729,
-      "val_acc": 0.5429999999999999,
-      "test_acc": 0.5355,
-      "train_loss": 0.9634,
-      "val_loss": 1.3185,
-      "test_loss": 1.3209,
-      "train_test_gap_pt": 13.740000000000007
+      "train_acc": 0.6712,
+      "val_acc": 0.5396,
+      "test_acc": 0.5315,
+      "train_loss": 0.9664,
+      "val_loss": 1.3191,
+      "test_loss": 1.3235,
+      "train_test_gap_pt": 13.970000000000004
     },
     "CNN": {
       "parameters": 60362,
@@ -25,16 +25,16 @@
       "train_test_gap_pt": 7.643333333333335
     }
   },
-  "test_acc_diff_pt": 17.06,
-  "val_acc_diff_pt": 16.800000000000004,
-  "gap_diff_pt": -6.096666666666672,
+  "test_acc_diff_pt": 17.459999999999997,
+  "val_acc_diff_pt": 17.14,
+  "gap_diff_pt": -6.326666666666669,
   "param_ratio_mlp_over_cnn": 28.28392034723833,
   "lr_search": {
     "0.001": {
       "MLP": {
         "best_epoch": 12,
-        "val_loss": 1.3185,
-        "val_acc": 0.5429999999999999
+        "val_loss": 1.3191,
+        "val_acc": 0.5396
       },
       "CNN": {
         "best_epoch": 20,
@@ -45,8 +45,8 @@
     "0.005": {
       "MLP": {
         "best_epoch": 5,
-        "val_loss": 1.3444,
-        "val_acc": 0.5336
+        "val_loss": 1.353,
+        "val_acc": 0.531
       },
       "CNN": {
         "best_epoch": 6,
@@ -56,9 +56,9 @@
     },
     "0.01": {
       "MLP": {
-        "best_epoch": 3,
-        "val_loss": 1.396,
-        "val_acc": 0.511
+        "best_epoch": 5,
+        "val_loss": 1.3921,
+        "val_acc": 0.5224
       },
       "CNN": {
         "best_epoch": 5,
@@ -68,9 +68,9 @@
     },
     "0.05": {
       "MLP": {
-        "best_epoch": 3,
-        "val_loss": 1.9254,
-        "val_acc": 0.32020000000000004
+        "best_epoch": 1,
+        "val_loss": 1.8947,
+        "val_acc": 0.3208
       },
       "CNN": {
         "best_epoch": 10,
@@ -80,8 +80,8 @@
     }
   },
   "same_lr_val_acc_diff_pt": {
-    "min": 16.520000000000014,
-    "max": 28.59999999999999
+    "min": 16.860000000000007,
+    "max": 28.54
   },
   "cnn_per_class": {
     "airplane": {
@@ -155,10 +155,10 @@
   "seeds": {
     "MLP": {
       "n": 5,
-      "test_acc_mean": 53.477999999999994,
-      "test_acc_sd": 0.4122135368956235,
-      "gap_mean": 14.092000000000008,
-      "gap_sd": 0.450410923490986
+      "test_acc_mean": 53.632000000000005,
+      "test_acc_sd": 0.4169772176030733,
+      "gap_mean": 14.691999999999997,
+      "gap_sd": 1.1380992926805609
     },
     "CNN": {
       "n": 5,
