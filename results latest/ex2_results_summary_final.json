@@ -1,0 +1,22 @@
+{
+  "MLP": {
+    "parameters": 1707274,
+    "learning_rate": 0.001,
+    "selected_epoch": 12,
+    "test_acc_seed42": 53.290000000000006,
+    "test_loss_seed42": 1.323377495574951,
+    "train_test_gap_seed42": 14.11,
+    "test_acc_mean_5_seeds": 53.374,
+    "test_acc_sd_5_seeds": 0.22232858565645763
+  },
+  "CNN": {
+    "parameters": 60362,
+    "learning_rate": 0.005,
+    "selected_epoch": 6,
+    "test_acc_seed42": 70.61,
+    "test_loss_seed42": 0.8670466588020325,
+    "train_test_gap_seed42": 7.643333333333335,
+    "test_acc_mean_5_seeds": 71.178,
+    "test_acc_sd_5_seeds": 0.4779853554241979
+  }
+}
