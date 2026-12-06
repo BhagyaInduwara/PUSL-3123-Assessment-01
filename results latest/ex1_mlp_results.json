@@ -12,6 +12,6 @@
   "val_acc": 0.5428,
   "test_loss": 1.323377495574951,
   "test_acc": 0.5329,
-  "avg_epoch_time_s": 23.055095418294272,
+  "avg_epoch_time_s": 20.207301656405132,
   "device": "cpu"
 }
