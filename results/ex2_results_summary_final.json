@@ -1,0 +1,171 @@
+{
+  "models": {
+    "MLP": {
+      "parameters": 1707274,
+      "selected_epoch": 12,
+      "learning_rate": 0.001,
+      "train_acc": 0.6712,
+      "val_acc": 0.5396,
+      "test_acc": 0.5315,
+      "train_loss": 0.9664,
+      "val_loss": 1.3191,
+      "test_loss": 1.3235,
+      "train_test_gap_pt": 13.970000000000004
+    },
+    "CNN": {
+      "parameters": 60362,
+      "selected_epoch": 6,
+      "learning_rate": 0.005,
+      "train_acc": 0.7825333333333333,
+      "val_acc": 0.711,
+      "test_acc": 0.7061,
+      "train_loss": 0.6447752863989936,
+      "val_loss": 0.8511671068191529,
+      "test_loss": 0.8670466588020325,
+      "train_test_gap_pt": 7.643333333333335
+    }
+  },
+  "test_acc_diff_pt": 17.459999999999997,
+  "val_acc_diff_pt": 17.14,
+  "gap_diff_pt": -6.326666666666669,
+  "param_ratio_mlp_over_cnn": 28.28392034723833,
+  "lr_search": {
+    "0.001": {
+      "MLP": {
+        "best_epoch": 12,
+        "val_loss": 1.3191,
+        "val_acc": 0.5396
+      },
+      "CNN": {
+        "best_epoch": 20,
+        "val_loss": 0.8532314325332642,
+        "val_acc": 0.7082
+      }
+    },
+    "0.005": {
+      "MLP": {
+        "best_epoch": 5,
+        "val_loss": 1.353,
+        "val_acc": 0.531
+      },
+      "CNN": {
+        "best_epoch": 6,
+        "val_loss": 0.8511671068191529,
+        "val_acc": 0.711
+      }
+    },
+    "0.01": {
+      "MLP": {
+        "best_epoch": 5,
+        "val_loss": 1.3921,
+        "val_acc": 0.5224
+      },
+      "CNN": {
+        "best_epoch": 5,
+        "val_loss": 0.8557958162307739,
+        "val_acc": 0.712
+      }
+    },
+    "0.05": {
+      "MLP": {
+        "best_epoch": 1,
+        "val_loss": 1.8947,
+        "val_acc": 0.3208
+      },
+      "CNN": {
+        "best_epoch": 10,
+        "val_loss": 1.188909115600586,
+        "val_acc": 0.6062
+      }
+    }
+  },
+  "same_lr_val_acc_diff_pt": {
+    "min": 16.860000000000007,
+    "max": 28.54
+  },
+  "cnn_per_class": {
+    "airplane": {
+      "recall": 0.736,
+      "precision": 0.773109243697479
+    },
+    "automobile": {
+      "recall": 0.843,
+      "precision": 0.8074712643678161
+    },
+    "bird": {
+      "recall": 0.489,
+      "precision": 0.6744827586206896
+    },
+    "cat": {
+      "recall": 0.413,
+      "precision": 0.6182634730538922
+    },
+    "deer": {
+      "recall": 0.616,
+      "precision": 0.6688382193268186
+    },
+    "dog": {
+      "recall": 0.666,
+      "precision": 0.592
+    },
+    "frog": {
+      "recall": 0.885,
+      "precision": 0.6316916488222698
+    },
+    "horse": {
+      "recall": 0.814,
+      "precision": 0.6945392491467577
+    },
+    "ship": {
+      "recall": 0.845,
+      "precision": 0.7759412304866851
+    },
+    "truck": {
+      "recall": 0.754,
+      "precision": 0.8349944629014396
+    }
+  },
+  "cnn_top_mistakes": [
+    {
+      "true": "cat",
+      "predicted": "dog",
+      "count": 218
+    },
+    {
+      "true": "deer",
+      "predicted": "frog",
+      "count": 134
+    },
+    {
+      "true": "cat",
+      "predicted": "frog",
+      "count": 132
+    },
+    {
+      "true": "bird",
+      "predicted": "frog",
+      "count": 124
+    },
+    {
+      "true": "truck",
+      "predicted": "automobile",
+      "count": 101
+    }
+  ],
+  "seeds": {
+    "MLP": {
+      "n": 5,
+      "test_acc_mean": 53.632000000000005,
+      "test_acc_sd": 0.4169772176030733,
+      "gap_mean": 14.691999999999997,
+      "gap_sd": 1.1380992926805609
+    },
+    "CNN": {
+      "n": 5,
+      "test_acc_mean": 71.178,
+      "test_acc_sd": 0.4779853554241979,
+      "gap_mean": 8.679777777777778,
+      "gap_sd": 1.273000101830029
+    }
+  }
+}
